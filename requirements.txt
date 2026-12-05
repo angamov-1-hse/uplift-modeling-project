@@ -1,0 +1,7 @@
+scikit-uplift
+pandas
+numpy
+matplotlib
+seaborn
+ipykernel
+catboost
