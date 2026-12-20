@@ -1,0 +1,32 @@
+{
+  "model": "S-CatBoost",
+  "source_notebook": "Checkpoint 3/first_models.ipynb",
+  "dataset": "X5 RetailHero",
+  "training_rows": 149845,
+  "holdout_rows": 49949,
+  "features": [
+    "age",
+    "gender_code",
+    "has_redeemed",
+    "total_spend",
+    "visits",
+    "total_items",
+    "avg_unique_products",
+    "reg_points_received",
+    "reg_points_spent",
+    "exp_points_spent",
+    "average_check",
+    "recency_days",
+    "active_span_days",
+    "points_spent_ratio",
+    "card_tenure_days",
+    "has_purchases"
+  ],
+  "treatment_feature": "treatment",
+  "catboost_version": "1.2.10",
+  "metrics": {
+    "auuc": 0.026436957828587713,
+    "qini": 0.01731571056070439
+  },
+  "sha256": "4068791e921964c1f04cfc262445738d81457d9729eaab803b6be346d467ac58"
+}

@@ -1,0 +1,42 @@
+{
+  "clients": [
+    {
+      "client_id": "client-01",
+      "age": 30.0,
+      "gender_code": 1,
+      "has_redeemed": 1,
+      "total_spend": 9541.59,
+      "visits": 7.0,
+      "total_items": 83.0,
+      "avg_unique_products": 9.428571428571429,
+      "reg_points_received": 114.1,
+      "reg_points_spent": 0.0,
+      "exp_points_spent": 0.0,
+      "average_check": 1363.0842857142857,
+      "recency_days": 2.5965277777777778,
+      "active_span_days": 98.0,
+      "points_spent_ratio": 0.0,
+      "card_tenure_days": 693.0,
+      "has_purchases": 1
+    },
+    {
+      "client_id": "client-02",
+      "age": 68.0,
+      "gender_code": 0,
+      "has_redeemed": 1,
+      "total_spend": 236.0,
+      "visits": 4.0,
+      "total_items": 4.0,
+      "avg_unique_products": 1.0,
+      "reg_points_received": 0.5,
+      "reg_points_spent": -2.0,
+      "exp_points_spent": -90.0,
+      "average_check": 59.0,
+      "recency_days": 9.316585648148148,
+      "active_span_days": 94.0,
+      "points_spent_ratio": 0.008438818565400843,
+      "card_tenure_days": 355.0,
+      "has_purchases": 1
+    }
+  ]
+}

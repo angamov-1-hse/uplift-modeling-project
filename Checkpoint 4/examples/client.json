@@ -1,0 +1,18 @@
+{
+  "age": 30.0,
+  "gender_code": 1,
+  "has_redeemed": 1,
+  "total_spend": 9541.59,
+  "visits": 7.0,
+  "total_items": 83.0,
+  "avg_unique_products": 9.428571428571429,
+  "reg_points_received": 114.1,
+  "reg_points_spent": 0.0,
+  "exp_points_spent": 0.0,
+  "average_check": 1363.0842857142857,
+  "recency_days": 2.5965277777777778,
+  "active_span_days": 98.0,
+  "points_spent_ratio": 0.0,
+  "card_tenure_days": 693.0,
+  "has_purchases": 1
+}
